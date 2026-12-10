@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="aaaace23-38e3-4e48-b7d3-8b829aa7ddd7" name="Changes" comment="jupyter block with theory">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Cartesian_DOS.ipynb" beforeDir="false" afterPath="$PROJECT_DIR$/Cartesian_DOS.ipynb" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Jupyter Notebook" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="dev-phil" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Philippe-Michaud&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Philippe-Michaud/PHYS459_FinalProject_DOS_Calculator.git&quot;,
+    &quot;accountId&quot;: &quot;c62be011-2317-472c-b221-99cf311a54f5&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 5
+}</component>
+  <component name="ProjectId" id="3NDPAv4PlmlZS2PkBvnMVhb1RCu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "dev-phil",
+    "last_opened_file_path": "C:/Users/micha/OneDrive/Desktop/School/F26/PHYS 459/Final_project",
+    "settings.editor.selected.configurable": "editor.stickyLines"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-164cda30dcd9-0af03a5fa574-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.26830.99" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="aaaace23-38e3-4e48-b7d3-8b829aa7ddd7" name="Changes" comment="" />
+      <created>1796778526094</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796778526094</updated>
+    </task>
+    <task id="LOCAL-00001" summary="some stuff">
+      <option name="closed" value="true" />
+      <created>1796791279793</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1796791279793</updated>
+    </task>
+    <task id="LOCAL-00002" summary="some stuff">
+      <option name="closed" value="true" />
+      <created>1796791360096</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1796791360096</updated>
+    </task>
+    <task id="LOCAL-00003" summary="trying out cartesian approach to account for anisotropy of other spectra">
+      <option name="closed" value="true" />
+      <created>1796794954128</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1796794954128</updated>
+    </task>
+    <task id="LOCAL-00004" summary="adding 1d, 2d root finding">
+      <option name="closed" value="true" />
+      <created>1796849918461</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1796849918461</updated>
+    </task>
+    <task id="LOCAL-00005" summary="starting 3d root finder, adding comments">
+      <option name="closed" value="true" />
+      <created>1796853081847</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1796853081847</updated>
+    </task>
+    <task id="LOCAL-00006" summary="3d root is done with helper functions outside of the root_finder function for 2d and 3d">
+      <option name="closed" value="true" />
+      <created>1796854086683</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1796854086683</updated>
+    </task>
+    <task id="LOCAL-00007" summary="spectra definitions">
+      <option name="closed" value="true" />
+      <created>1796855539090</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1796855539090</updated>
+    </task>
+    <task id="LOCAL-00008" summary="building DOS function">
+      <option name="closed" value="true" />
+      <created>1796857188905</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1796857188905</updated>
+    </task>
+    <task id="LOCAL-00009" summary="jupyter block with theory">
+      <option name="closed" value="true" />
+      <created>1796929497485</created>
+      <option name="number" value="00009" />
+      <option name="presentableId" value="LOCAL-00009" />
+      <option name="project" value="LOCAL" />
+      <updated>1796929497485</updated>
+    </task>
+    <option name="localTasksCounter" value="10" />
+    <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="some stuff" />
+    <MESSAGE value="trying out cartesian approach to account for anisotropy of other spectra" />
+    <MESSAGE value="adding 1d, 2d root finding" />
+    <MESSAGE value="starting 3d root finder, adding comments" />
+    <MESSAGE value="3d root is done with helper functions outside of the root_finder function for 2d and 3d" />
+    <MESSAGE value="spectra definitions" />
+    <MESSAGE value="building DOS function" />
+    <MESSAGE value="jupyter block with theory" />
+    <option name="LAST_COMMIT_MESSAGE" value="jupyter block with theory" />
+  </component>
+</project>
